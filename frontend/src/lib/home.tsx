@@ -58,34 +58,31 @@ export interface PricingTier {
 }
 
 export const siteConfig = {
-  name: 'AniSora AI',
+  name: 'ChatGPT Atlas',
   description:
-    'AniSora AI is a powerful open-source AI model for generating anime-style videos.',
-  cta: 'Start Free',
-  url: process.env.NEXT_PUBLIC_APP_URL || 'https://www.anisora.ai',
+    'ChatGPT Atlas is a revolutionary web browser built with ChatGPT at its core.',
+  cta: 'Download Atlas',
+  url: process.env.NEXT_PUBLIC_APP_URL || 'https://chatgpt.com/atlas',
   keywords: [
-    'AI Agent',
-    'anime videos',
-    'anime-style videos',
-    'generate anime videos',
-    'Open Source AI',
-    'Autonomous Agent',
-    'Generalist AI',
+    'AI Browser',
+    'ChatGPT Browser',
+    'AI Assistant',
+    'Browser with AI',
+    'Intelligent Browser',
+    'Agent Mode',
+    'ChatGPT Atlas',
   ],
   links: {
-    email: 'liaokuanya0907@gmail.com',
-    discord: 'https://discord.gg/anisora',
-    github: 'https://github.com/bilibili/Index-anisora',
+    email: 'support@openai.com',
+    discord: 'https://discord.gg/openai',
+    github: 'https://github.com/openai',
   },
   nav: {
     links: [
-      { id: 1, name: 'Home', href: '#hero' },
-      { id: 2, name: 'Use Cases', href: '#showcase' },
-      { id: 3, name: 'Open Source', href: '#open-source' },
-      { id: 4, name: 'FAQ', href: '#faq' },
-      { id: 99, name: 'Index‑TTS', href: '/index-tts' },
-      { id: 100, name: 'Sora Watermark', href: '/sora-watermark-remove' },
-      // { id: 5, name: 'Pricing', href: '#pricing' },
+      { id: 1, name: 'Features', href: '#features' },
+      { id: 2, name: 'Agent Mode', href: '#agent' },
+      { id: 3, name: 'Privacy', href: '#privacy' },
+      { id: 4, name: 'About', href: '#about' },
     ],
   },
   hero: {
@@ -115,12 +112,12 @@ export const siteConfig = {
         />
       </svg>
     ),
-    badge: '100% OPEN SOURCE',
-    githubUrl: 'https://github.com/bilibili/Index-anisora',
-    title: 'AniSora, the AI Employee.',
+    badge: 'THE BROWSER WITH CHATGPT BUILT IN',
+    githubUrl: 'https://github.com/openai',
+    title: 'ChatGPT Atlas',
     description:
-      'the most powerful open-source animated video generation model.',
-    inputPlaceholder: 'Ask AniSora to...',
+      'A new web browser built with ChatGPT at its core.',
+    inputPlaceholder: 'Ask ChatGPT to...',
   },
   cloudPricingItems: [
     {

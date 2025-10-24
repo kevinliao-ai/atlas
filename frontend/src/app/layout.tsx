@@ -35,11 +35,11 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   keywords: siteConfig.keywords,
   authors: [
-    { name: 'AniSora Team', url: 'https://github.com/bilibili/Index-anisora' },
+    { name: 'OpenAI Team', url: 'https://openai.com' },
   ],
-  creator: 'AniSora Team',
-  publisher: 'Bilibili',
-  applicationName: 'AniSora',
+  creator: 'OpenAI',
+  publisher: 'OpenAI',
+  applicationName: 'ChatGPT Atlas',
   category: 'Technology',
   formatDetection: {
     telephone: false,
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
         url: '/banner.png',
         width: 1200,
         height: 630,
-        alt: 'AniSora - Open Source Generalist AI Agent',
+        alt: 'ChatGPT Atlas - The Browser with ChatGPT Built In',
         type: 'image/png',
       },
     ],
@@ -78,14 +78,14 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: siteConfig.title,
     description: siteConfig.description,
-    creator: '@bilibili',
-    site: '@bilibili',
+    creator: '@OpenAI',
+    site: '@OpenAI',
     images: [
       {
         url: '/banner.png',
         width: 1200,
         height: 630,
-        alt: 'AniSora - Open Source Generalist AI Agent',
+        alt: 'ChatGPT Atlas - The Browser with ChatGPT Built In',
       },
     ],
   },
@@ -97,7 +97,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: siteConfig.url,
     types: {
-      'application/rss+xml': [{ url: '/rss.xml', title: 'AniSora RSS Feed' }],
+      'application/rss+xml': [{ url: '/rss.xml', title: 'ChatGPT Atlas RSS Feed' }],
     },
   },
 };
